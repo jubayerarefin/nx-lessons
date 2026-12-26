@@ -47,7 +47,7 @@
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "~21.2.24",
-    "@angular/cli": "~15.1.4",
+    "@angular/cli": "~22.3.1",
     "@angular/compiler-cli": "^10.0.0",
     "@angular/language-service": "^10.0.0",
     "@nrwl/cypress": "10.0.7",
